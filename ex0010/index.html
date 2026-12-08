@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon">
+    <title>Trabalhando com Links</title>
+</head>
+<body>
+    <h1>Usando Links Externos</h1>
+
+    <p>Você pode acessar meu<a href="https://gustavoguanabara.github.io/"> repositorio publico no GitHub</a></p> <!--Exemplo 1-->
+
+    <p>Você também pode acessar <a href="https://www.youtube.com/@Thallesns" target="_blank" rel="external">meu canal do youtube</a></p> <!-- Exemplo 2-->
+
+    <!--No exemplo 1 o Link sobrepoe ao meu site / 
+    No exemplo 2 ao adicionar "target="_blank" rel="external" " - O link abre em outra aba da pagina, mantendo a pagina do meu site e abrindo o link em uma aba externa -->
+
+    <!-- Ahh! Lembrando, para marcar um texto deixando como link, seleciono a parte do texto que quero linkar e aperto "CTRL+SHIFT+P"( ou na barra de pesquisa, digito " > "). Seleciono Emmet:wrap with abbreviation (para envolver com abreviação) e digito a TAG "a"--> 
+     <p>Exemplo para linkar uma parte do texto usando a TAG "a" = <a href="https://www.youtube.com/@Thallesns" target="_blank">Clique aqui para acessar meu canal do YOUTUBE</a></p> <!-- E como foi feito no exemplo 2, para abrir o link em uma segunda aba, só adicionar "target="_blank" rel="external" depois do link-->
+     <hr>
+     <h1>Usando Link Internos</h1> <!--Fazer link porém para uma pagina que faz parte do meu proprio site, diferente do link externo, como o proprio nome diz, linka para uma pagina fora do meu site.-->
+     <p>Esta é a primeira página do site. Se quiser acessar a segunda página <a href="pag002.html"rel="next">Clique Aqui!</a></p> <!--Para o codigo ficar mais completo, posso adicionar "rel="next" para ir a proxima pagina. Isso serve para o navegador utilizado entender que esse código é realmente para ir ou voltar da pagina/ adicionando uma semântica ao codigo-->
+     <hr>
+     <p>Esta página é um oferecimento <a href="https://www.youtube.com/@Thallesns"target="_blank"rel="nofollow">youtubeficticio</a> </p> <!-- aqui adiciono no target="_blank" para abrir o link em uma aba externa. Mas a semântica neste caso, por um link patrocinado por exemplo, coloco o rel="nofollow" para mmostrar ao mecanismo de busca que é algo que nao sigo, algo mometaneo, não dou aval para o conteudo necessariamente.-->
+     <hr>
+     <h2>Links para Download</h2>
+     <ul>
+        <li>
+            <a href="livros/Exemplo_Portfolio_PEI_ADS.pdf" download="Exemplo_Portfolio_PEI_ADS"type="application/pdf">Download Livro em PDF</a>
+    
+        </li>
+        <li>
+            <a href="livros/Exemplo_Portfolio_PEI_ADS.zip">Download Livro Arquivo ZIP</a>
+        </li>
+     </ul>
+     <!--Essa é a forma de acidionar um arquivo para Download-->
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon">
+    <title>Meus Videos em HTML5</title>
+</head>
+<body>
+    <h1>Inserindo Vídeos Hospetados Localmente</h1>
+    <p>Este video esta hospedado no meu proprio servidor</p>
+    <hr>
+    <video src="midia/Paisagem.webm" width="500" controls autoplay loop></video>
+    <hr>
+    <!-- ou a melhor maneira de colocar arquivo-->
+     <video width="500" controls loop poster="imagens/paisagem-web.jpg">
+        <source src="midia/paisagem-original.mp4" type="video/mp4">
+        <source src="midia/Paisagem.mov" type="video/mov">
+        <source src="midia/Paisagem.webm" type="video/webm">
+        <p>seu navegador não tem compartibilidade com arquivo mp4</p>
+     </video>
+     <hr>
+     <h1>Inserindo Vídeos do youtube</h1>
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/RnyVEsDhwYM?si=gBxn6D-yUYJWQxQz&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     <hr>
+
+</html>

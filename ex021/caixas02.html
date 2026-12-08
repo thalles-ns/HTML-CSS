@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping Tag's</title> <!--semânticas!-->
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: dimgray;
+            margin: 0px;
+
+        }
+        header{
+            text-align: center;
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+
+        }
+        h2{
+            text-align: center;
+        }
+        nav{
+            background-color: rgb(105, 103, 103);
+            padding: 3px;
+            box-shadow:  5px 3px 7px 1px rgba(70, 67, 67, 0.884);
+        }
+        nav > a{
+            
+            text-decoration: solid;
+            color: white;
+            font-weight: bold;
+            margin-right: 30px;
+        }
+        nav > a:hover{
+            text-decoration: underline;
+        }
+        main{
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 6px 4px 8px 3px rgb(73, 73, 73);
+
+        }
+        article{
+            background-color: lightgray;
+            padding: 5px;
+        }
+        article > aside{
+            background-color: rgb(126, 126, 126);
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            margin: 0px;
+        }
+        footer > p{
+            margin: 0px;
+        }
+        div#bola{
+            height: 100px;
+            width: 100px;
+            margin: 100px;
+            background-color: white;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site</h1>
+        <nav>
+            <a href="#">link</a>
+            <a href="#">link</a>
+            <a href="#">link</a>
+            <a href="#">link</a>
+            <a href="#">link</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <section id="assuntos">
+            <p>Esportes Tecnologia  Politica</p>
+
+        </section>
+        <section id="noticias">
+            <article>
+                <h2>Noticias sobre o Brasil</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio, quos facilis? Facere temporibus accusantium minus praesentium deleniti aut distinctio eius aliquid. Sed necessitatibus culpa ipsum error dolorem. Illo, voluptate. Exercitationem eveniet numquam ratione nihil corrupti labore hic quo possimus culpa iusto debitis quia, ad nesciunt porro minus error enim in consequatur laborum nobis doloremque sit provident perferendis asperiores. Officiis quia quod molestiae eveniet facilis quam cum, minima officia eaque quas! Tenetur quisquam delectus, labore et quaerat ad magni quidem perspiciatis molestiae porro ducimus ratione tempore itaque doloremque earum? Placeat necessitatibus impedit est laborum! Voluptatem, vitae at aliquid corrupti hic ab!</p>
+                <aside>
+                    <p>artigo escrito por seu zé</p>
+                </aside>
+            </article>
+        </section>
+
+    </main>
+    <footer>
+        <p>Desenvolvido por Thalles Nogueira</p>
+    </footer>
+    <div id="bola">
+
+    </div>
+    
+</body>
+</html>

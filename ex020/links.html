@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+
+        /*
+                SELETORES PERSONALIZADOS
+             #  = id
+             .  = Class
+             :  = pseudo-class
+             :: = pseudo-element
+             >  = children
+        
+        */
+
+
+
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        a{
+            color: rgb(255, 77, 77);
+            text-decoration: none;
+            font-weight: bold;  
+        }
+        a:visited{
+            color: darkred;
+        }
+        a:hover{
+            color: black;
+            text-decoration: underline;
+        }
+        a:active{
+            color: darkred;
+        }
+        .especial{
+            background-color: rgba(255, 114, 114, 0.795);
+           
+        }
+        .especial:before{
+            content: '»';
+            color: darkgray;
+        }
+        .especial:after{
+            content: '«';
+            text-decoration: none;
+            font-weight: normal;
+            color: darkgray;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://github.com/thalles-ns" target="_blank">Repositório GitHub</a>
+        <li><a href="https://www.youtube.com/@Thallesns" target="_blank">Canal do Youtube</a>
+        <li><a href="https://www.linkedin.com/in/thallesns/" target="_blank" class="especial">Site do Linkedin</a>
+    </ul>
+</body>
+</html>
